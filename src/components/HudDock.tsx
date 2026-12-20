@@ -8,6 +8,7 @@ interface HudDockProps {
   selectedProjectId: string | null;
   hoveredProjectId: string | null;
   editMode: boolean;
+  showCalibratorButton?: boolean;
   zoomPercent: number;
   onSelectIsland: (island: IslandManifest) => void;
   onSelectProject: (islandId: string, project: ProjectItem) => void;
@@ -24,6 +25,7 @@ export const HudDock: React.FC<HudDockProps> = ({
   selectedProjectId,
   hoveredProjectId,
   editMode,
+  showCalibratorButton = false,
   zoomPercent,
   onSelectIsland,
   onSelectProject,
@@ -59,7 +61,9 @@ export const HudDock: React.FC<HudDockProps> = ({
           href="https://x.com/0xStruct"
           target="_blank"
           rel="noreferrer"
-          className="pointer-events-auto flex min-w-0 max-w-[calc(100%-56px)] items-center gap-2.5 rounded-2xl border-2 border-slate-800/80 bg-white/88 px-3 py-2 shadow-[0_8px_24px_rgba(15,23,42,0.1)] backdrop-blur-md transition hover:bg-white sm:max-w-none sm:gap-3 sm:px-4 sm:py-2.5"
+          className={`pointer-events-auto flex min-w-0 items-center gap-2.5 rounded-2xl border-2 border-slate-800/80 bg-white/88 px-3 py-2 shadow-[0_8px_24px_rgba(15,23,42,0.1)] backdrop-blur-md transition hover:bg-white sm:max-w-none sm:gap-3 sm:px-4 sm:py-2.5 ${
+            showCalibratorButton ? 'max-w-[calc(100%-56px)]' : 'max-w-full'
+          }`}
         >
           {avatarStep < avatarUrls.length ? (
             <img
@@ -123,20 +127,22 @@ export const HudDock: React.FC<HudDockProps> = ({
             </button>
           </div>
 
-          <button
-            type="button"
-            onClick={onToggleEditMode}
-            aria-pressed={editMode}
-            title="Toggle Calibrator Mode (?edit=true)"
-            className={`flex h-10 cursor-pointer items-center gap-1.5 rounded-2xl border-2 px-3.5 text-xs font-semibold shadow-[0_8px_24px_rgba(15,23,42,0.1)] backdrop-blur-md transition ${
-              editMode
-                ? 'border-amber-600 bg-amber-400 text-slate-950'
-                : 'border-slate-800/80 bg-white/88 text-slate-700 hover:bg-white'
-            }`}
-          >
-            <SlidersHorizontal className="h-3.5 w-3.5" />
-            <span className="hidden sm:inline">{editMode ? 'Exit Calibrator' : 'Calibrate'}</span>
-          </button>
+          {showCalibratorButton && (
+            <button
+              type="button"
+              onClick={onToggleEditMode}
+              aria-pressed={editMode}
+              title="Toggle Calibrator Mode (?edit=true)"
+              className={`flex h-10 cursor-pointer items-center gap-1.5 rounded-2xl border-2 px-3.5 text-xs font-semibold shadow-[0_8px_24px_rgba(15,23,42,0.1)] backdrop-blur-md transition ${
+                editMode
+                  ? 'border-amber-600 bg-amber-400 text-slate-950'
+                  : 'border-slate-800/80 bg-white/88 text-slate-700 hover:bg-white'
+              }`}
+            >
+              <SlidersHorizontal className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">{editMode ? 'Exit Calibrator' : 'Calibrate'}</span>
+            </button>
+          )}
         </div>
       </header>
 

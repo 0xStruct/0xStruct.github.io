@@ -16,6 +16,12 @@ function isEditQueryEnabled(): boolean {
   return new URLSearchParams(window.location.search).get('edit') === 'true';
 }
 
+function isLocalhost(): boolean {
+  if (typeof window === 'undefined') return false;
+  const host = window.location.hostname;
+  return host === 'localhost' || host === '127.0.0.1' || host === '::1';
+}
+
 export function App() {
   const viewportRef = useRef<HTMLDivElement | null>(null);
 
@@ -296,6 +302,7 @@ export function App() {
         selectedProjectId={selectedRef?.projectId ?? null}
         hoveredProjectId={hoveredProjectId}
         editMode={editMode}
+        showCalibratorButton={isLocalhost() || editMode}
         zoomPercent={Math.round(camera.zoom * 100)}
         onSelectIsland={handleSelectIsland}
         onSelectProject={handleSelectProject}
