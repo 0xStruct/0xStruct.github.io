@@ -15,10 +15,10 @@
     {
       "id": "airlock",
       "name": "Airlock",
-      "tagline": "Ingress & Payload Gate",
+      "tagline": "Verification-Guided IFC for AI Agents",
       "status": "live",
-      "badge": "INGRESS",
-      "description": "Sanitizes, seals, and meters incoming artifacts before releasing them onto the verification conveyor. Available at airlock.im.",
+      "badge": "IFC · MCP",
+      "description": "Verification-guided authorization and Information-Flow Control (IFC) policy engine for autonomous AI agents (Claude Code, Codex CLI, MCP runtimes). Pairs a zero-sorry Lean 4 formal spec with a Rust runtime enforcing a 2D Confidentiality × Integrity lattice outside the model.",
       "sprite": "./sprites/airlock.webp",
       "hoverMotion": "lift",
       "pinAnchor": { "x": 470, "y": 215 },
@@ -36,19 +36,19 @@
         "github": "https://github.com/0xStruct/airlock"
       },
       "highlights": [
-        "Deterministic payload sealing",
-        "Zero-trust boundary metering",
-        "Automated backpressure control"
+        "2D Confidentiality × Integrity lattice (forbid always wins)",
+        "Lean 4 formal spec + Rust evaluator & differential testing",
+        "MCP proxy, agent hooks, HITL approvals & OS sandbox bridge"
       ],
       "accentColor": "#38bdf8"
     },
     {
       "id": "helium",
       "name": "Helium",
-      "tagline": "Buoyancy & Lift Runtime",
+      "tagline": "Zero-LLVM Lean 4 → Minimal WASM Compiler",
       "status": "live",
-      "badge": "RUNTIME",
-      "description": "Pressurized lift-gas refinery powering the ecosystem's lightweight execution fleet. Supplies buoyant capacity and telemetry to docked airships.",
+      "badge": "COMPILER",
+      "description": "Zero-LLVM compiler lowering formally verified Lean 4 protocol math, risk engines, and cryptographic precompiles directly to tiny, heap-free WebAssembly binaries (294 B – 3.4 KB Brotli) with 108 kernel-checked theorems, 0 sorry, and 0 custom axioms.",
       "sprite": "./sprites/helium.webp",
       "hoverMotion": "lift",
       "pinAnchor": { "x": 805, "y": 48 },
@@ -66,9 +66,9 @@
         "github": "https://github.com/0xStruct/helium-airship"
       },
       "highlights": [
-        "Ultra-low overhead lift gas",
-        "Continuous pressure telemetry",
-        "Direct manifold link to Airship"
+        "108 kernel-checked Lean 4 theorems · 0 sorry · 0 custom axioms",
+        "Direct Lean 4 LCNF → WasmIR with mechanized semantics",
+        "Bit-exact browser (helium_pure.wasm) ↔ on-chain parity"
       ],
       "accentColor": "#2dd4bf"
     },
@@ -105,10 +105,10 @@
     {
       "id": "airship",
       "name": "Airship",
-      "tagline": "Verified Cargo Dispatch",
+      "tagline": "Verified Multi-Chain WASM Contract Suite",
       "status": "live",
-      "badge": "VERIFIED",
-      "description": "Helium-buoyed transport vessel moored at the eastern sky-dock. Loads verified payloads and ferries them across the archipelago. Available at airship.im.",
+      "badge": "WASM",
+      "description": "Formally verified smart-contract and precompile fleet powered by Helium. Write protocol math, passkey verifiers, perps risk engines, or Poseidon ZK nullifiers once in Lean 4 and deploy across Arbitrum Stylus, NEAR, Stellar Soroban, CosmWasm, and browser WASM.",
       "sprite": "./sprites/airship.webp",
       "hoverMotion": "bob",
       "pinAnchor": { "x": 1150, "y": 182 },
@@ -126,9 +126,9 @@
         "github": "https://github.com/0xStruct/helium-airship"
       },
       "highlights": [
-        "Carries exclusively Verified crates",
-        "Inter-island archipelago routes",
-        "Buoyant Helium-fed propulsion"
+        "Targets Arbitrum Stylus, NEAR, Stellar Soroban & CosmWasm",
+        "Ed25519, P-256 Passkeys, Poseidon ZK & Perps Risk Engines",
+        "294 B – 3.4 KB Brotli binaries well under 24 KB Stylus limit"
       ],
       "accentColor": "#818cf8"
     }
