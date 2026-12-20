@@ -80,7 +80,7 @@ export const HudDock: React.FC<HudDockProps> = ({
               0xStruct&apos;s Ecosystem
             </h1>
             <p className="truncate text-[11px] font-medium text-slate-500">
-              {activeIsland?.subtitle ?? 'Interactive 2.5D Archipelago'}
+              Sovereign future, backed by proofs.
             </p>
           </div>
         </a>
