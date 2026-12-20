@@ -215,6 +215,46 @@ export const IslandLayer: React.FC<IslandLayerProps> = ({
             );
           }
 
+          if (fx.type === 'character-speech' && fx.sprite) {
+            const charH = fx.height ?? 86;
+            const spriteUrl = resolveIslandAssetUrl(basePath, fx.sprite);
+            return (
+              <div
+                key={fx.id}
+                className="absolute flex flex-col items-center"
+                style={{
+                  left: fx.position.x,
+                  top: fx.position.y,
+                  transform: 'translate(-50%, -100%)',
+                }}
+              >
+                {fx.label && (
+                  <div className="sprite-bob relative mb-1.5 whitespace-nowrap rounded-2xl border-2 border-slate-800 bg-white px-3 py-1 font-display text-xs font-bold tracking-tight text-slate-900 shadow-[0_6px_14px_rgba(15,23,42,0.16)]">
+                    {fx.label}
+                    <span
+                      className="absolute -bottom-[7px] left-1/2 h-3 w-3 -translate-x-1/2 rotate-45 border-r-2 border-b-2 border-slate-800 bg-white"
+                      aria-hidden="true"
+                    />
+                  </div>
+                )}
+                <div className="relative flex flex-col items-center">
+                  {/* Soft contact shadow beneath boots */}
+                  <div
+                    className="absolute bottom-0.5 h-3 w-11 rounded-full bg-slate-900/20 blur-[1.5px]"
+                    aria-hidden="true"
+                  />
+                  <img
+                    src={spriteUrl}
+                    alt=""
+                    draggable={false}
+                    style={{ height: charH, width: 'auto' }}
+                    className="relative drop-shadow-[0_2px_4px_rgba(15,23,42,0.14)]"
+                  />
+                </div>
+              </div>
+            );
+          }
+
           return null;
         })}
       </div>

@@ -195,6 +195,14 @@
       "position": { "x": 1068, "y": 584 },
       "color": "#fb7185",
       "label": "REJECT"
+    },
+    {
+      "id": "sovereignty-engineer",
+      "type": "character-speech",
+      "position": { "x": 800, "y": 698 },
+      "sprite": "./sprites/engineer.webp",
+      "height": 84,
+      "label": "Sovereignty!"
     }
   ]
 }

@@ -55,10 +55,12 @@ export interface ConveyorTrack {
 
 export interface IslandEffect {
   id: string;
-  type: 'scanner-beam' | 'steam-puff' | 'beacon';
+  type: 'scanner-beam' | 'steam-puff' | 'beacon' | 'character-speech';
   position: Vec2;
   color?: string;
   label?: string;
+  sprite?: string;
+  height?: number;
 }
 
 export interface IslandConnector {
