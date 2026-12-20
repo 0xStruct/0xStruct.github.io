@@ -44,7 +44,7 @@ export const ProjectDrawer: React.FC<ProjectDrawerProps> = ({
     <aside
       role="dialog"
       aria-label={`${project.name} details`}
-      className="fixed inset-x-3 bottom-3.5 z-40 flex max-h-[52vh] flex-col overflow-hidden rounded-3xl border-2 border-slate-800/85 bg-white/95 shadow-[0_20px_50px_rgba(15,23,42,0.22)] backdrop-blur-xl md:inset-x-auto md:top-20 md:right-5 md:bottom-auto md:max-h-[calc(100vh-9.5rem)] md:w-[370px]"
+      className="fixed inset-x-3 bottom-3.5 z-40 flex h-[360px] max-h-[54vh] flex-col overflow-hidden rounded-3xl border-2 border-slate-800/85 bg-white/95 shadow-[0_20px_50px_rgba(15,23,42,0.22)] backdrop-blur-xl md:inset-x-auto md:top-20 md:right-5 md:bottom-auto md:h-[450px] md:max-h-[calc(100vh-9.5rem)] md:w-[370px]"
     >
       {/* Fixed Header */}
       <div className="shrink-0 px-4 pt-3.5 pb-2.5 md:px-6 md:pt-5 md:pb-3">
@@ -84,7 +84,7 @@ export const ProjectDrawer: React.FC<ProjectDrawerProps> = ({
       </div>
 
       {/* Scrollable Middle Body */}
-      <div className="no-scrollbar min-h-0 flex-1 overflow-y-auto px-4 py-1 md:px-6 md:py-1.5">
+      <div className="no-scrollbar min-h-0 flex-1 overflow-y-auto overscroll-contain touch-pan-y px-4 pt-1 pb-3 md:px-6 md:pt-1.5 md:pb-4">
         <p className="text-xs leading-relaxed text-slate-700 md:text-sm">
           {project.description}
         </p>
