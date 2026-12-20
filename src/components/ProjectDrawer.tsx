@@ -92,7 +92,7 @@ export const ProjectDrawer: React.FC<ProjectDrawerProps> = ({
         {project.highlights && project.highlights.length > 0 && (
           <div className="mt-3 rounded-2xl border border-slate-200/80 bg-slate-50/80 p-3 md:mt-4 md:p-3.5">
             <h3 className="font-mono text-[10px] font-semibold uppercase tracking-wider text-slate-500 md:text-[11px]">
-              Pipeline Capabilities
+              {project.highlightsTitle ?? 'Pipeline Capabilities'}
             </h3>
             <ul className="mt-2 space-y-1.5 md:mt-2.5 md:space-y-2">
               {project.highlights.map((item) => (

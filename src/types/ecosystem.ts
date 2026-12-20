@@ -33,6 +33,7 @@ export interface ProjectItem {
   hitbox: Point2D[];
   links: ProjectLinks;
   highlights?: string[];
+  highlightsTitle?: string;
   accentColor?: string;
 }
 

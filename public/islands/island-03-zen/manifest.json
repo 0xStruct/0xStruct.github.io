@@ -1,0 +1,48 @@
+{
+  "id": "island-03-zen",
+  "name": "Zen Garden",
+  "subtitle": "Island 03 — Interests, Beliefs & Notes",
+  "worldPos": { "x": 920, "y": 830 },
+  "size": { "w": 600, "h": 338 },
+  "baseImage": "./base.webp",
+  "dockAnchors": {
+    "NW": { "x": 220, "y": 130 },
+    "NE": { "x": 380, "y": 130 },
+    "SE": { "x": 380, "y": 210 },
+    "SW": { "x": 220, "y": 210 }
+  },
+  "projects": [
+    {
+      "id": "zen-stones",
+      "name": "Zen Garden",
+      "tagline": "Interests, Beliefs & Writing",
+      "status": "live",
+      "badge": "BLOG",
+      "description": "A quiet 2×2 corner of the archipelago for stepping back from the conveyor belts. Balanced stones reflect how I think about engineering: keep the base minimal, prove what matters, and build systems calm enough to endure.",
+      "sprite": "./sprites/stones.webp",
+      "hoverMotion": "lift",
+      "pinAnchor": { "x": 300, "y": 64 },
+      "cameraFocus": { "x": 300, "y": 165, "zoom": 1.85 },
+      "hitbox": [
+        [240, 120],
+        [300, 82],
+        [360, 120],
+        [360, 195],
+        [300, 222],
+        [240, 195]
+      ],
+      "links": {
+        "docs": "https://0xstruct.github.io/blog"
+      },
+      "highlightsTitle": "Interests & Beliefs",
+      "highlights": [
+        "Digital sovereignty belongs to individuals, not intermediaries",
+        "Math & formal proofs turn fragile trust into durable guarantees",
+        "Minimalism, calm craftsmanship, and long-horizon thinking"
+      ],
+      "accentColor": "#10b981"
+    }
+  ],
+  "conveyors": [],
+  "effects": []
+}

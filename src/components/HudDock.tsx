@@ -175,21 +175,23 @@ export const HudDock: React.FC<HudDockProps> = ({
             {islands.map((isl, idx) => {
               const isCurrent = isl.id === activeIsland?.id;
               const isWip = isl.projects.every((p) => p.status === 'wip');
+              const shortName = isl.name.split(' ')[0];
               return (
                 <button
                   key={isl.id}
                   type="button"
                   onClick={() => onSelectIsland(isl)}
-                  className={`flex shrink-0 cursor-pointer items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold transition sm:px-3 ${
+                  className={`flex shrink-0 cursor-pointer items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-semibold transition sm:gap-1.5 sm:px-3 ${
                     isCurrent
                       ? 'bg-slate-900 text-white shadow-xs'
                       : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
                   }`}
                 >
                   <span className="font-mono opacity-65">0{idx + 1}</span>
-                  <span>{isl.name}</span>
+                  <span className="sm:hidden">{shortName}</span>
+                  <span className="hidden sm:inline">{isl.name}</span>
                   {isWip && (
-                    <span className="rounded-full bg-amber-400/90 px-1.5 py-0.2 font-mono text-[9px] font-bold text-slate-950">
+                    <span className="hidden rounded-full bg-amber-400/90 px-1.5 py-0.2 font-mono text-[9px] font-bold text-slate-950 sm:inline">
                       WIP
                     </span>
                   )}
