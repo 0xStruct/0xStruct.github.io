@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <!-- Airlock Structure: centered on (445, 480) in 1600x900 frame -->
+  <g stroke="#243042" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Base plinth -->
+    <polygon points="445,432 528,474 445,516 362,474" fill="#e2e8f0"/>
+    <polygon points="362,474 445,516 445,536 362,494" fill="#94a3b8"/>
+    <polygon points="528,474 445,516 445,536 528,494" fill="#64748b"/>
+
+    <!-- Main Chamber Body -->
+    <polygon points="445,356 518,392 445,428 372,392" fill="#f8fafc"/>
+    <polygon points="372,392 445,428 445,508 372,472" fill="#bae6fd"/>
+    <polygon points="518,392 445,428 445,508 518,472" fill="#7dd3fc"/>
+
+    <!-- Recessed Blast Door facing Belt (SE face) -->
+    <polygon points="462,438 504,417 504,478 462,499" fill="#334155"/>
+    <polygon points="468,443 498,428 498,474 468,489" fill="#1e293b"/>
+    <!-- Hazard chevron accent above door -->
+    <polygon points="462,430 504,409 504,417 462,438" fill="#fbbf24"/>
+
+    <!-- Left Pressure Window -->
+    <polygon points="388,415 426,434 426,466 388,447" fill="#e0f2fe"/>
+    <line x1="395" y1="423" x2="418" y2="435" stroke="#ffffff" stroke-width="3"/>
+
+    <!-- Roof Dome & Beacon -->
+    <polygon points="445,342 496,368 445,394 394,368" fill="#e0f2fe"/>
+    <ellipse cx="445" cy="364" rx="22" ry="11" fill="#38bdf8"/>
+    <circle cx="445" cy="356" r="5" fill="#fef08a"/>
+  </g>
+</svg>

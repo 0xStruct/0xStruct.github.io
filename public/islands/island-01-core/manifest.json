@@ -1,0 +1,200 @@
+{
+  "id": "island-01-core",
+  "name": "Core Pipeline",
+  "subtitle": "Island 01 — Ingestion, Verification & Airship Dispatch",
+  "worldPos": { "x": 0, "y": 0 },
+  "size": { "w": 1600, "h": 900 },
+  "baseImage": "./base.webp",
+  "dockAnchors": {
+    "NE": { "x": 1120, "y": 300 },
+    "SE": { "x": 1120, "y": 600 },
+    "SW": { "x": 480, "y": 600 },
+    "NW": { "x": 480, "y": 300 }
+  },
+  "projects": [
+    {
+      "id": "airlock",
+      "name": "Airlock",
+      "tagline": "Ingress & Payload Gate",
+      "status": "live",
+      "badge": "INGRESS",
+      "description": "Sanitizes, seals, and meters incoming artifacts before releasing them onto the verification conveyor. Available at airlock.im.",
+      "sprite": "./sprites/airlock.webp",
+      "hoverMotion": "lift",
+      "pinAnchor": { "x": 470, "y": 215 },
+      "cameraFocus": { "x": 470, "y": 370, "zoom": 1.6 },
+      "hitbox": [
+        [365, 340],
+        [470, 275],
+        [575, 340],
+        [575, 430],
+        [470, 478],
+        [365, 425]
+      ],
+      "links": {
+        "docs": "https://airlock.im",
+        "github": "https://github.com/0xStruct/airlock"
+      },
+      "highlights": [
+        "Deterministic payload sealing",
+        "Zero-trust boundary metering",
+        "Automated backpressure control"
+      ],
+      "accentColor": "#38bdf8"
+    },
+    {
+      "id": "helium",
+      "name": "Helium",
+      "tagline": "Buoyancy & Lift Runtime",
+      "status": "live",
+      "badge": "RUNTIME",
+      "description": "Pressurized lift-gas refinery powering the ecosystem's lightweight execution fleet. Supplies buoyant capacity and telemetry to docked airships.",
+      "sprite": "./sprites/helium.webp",
+      "hoverMotion": "lift",
+      "pinAnchor": { "x": 805, "y": 48 },
+      "cameraFocus": { "x": 805, "y": 195, "zoom": 1.55 },
+      "hitbox": [
+        [700, 155],
+        [805, 95],
+        [915, 165],
+        [915, 255],
+        [805, 300],
+        [700, 250]
+      ],
+      "links": {
+        "docs": "https://airship.im",
+        "github": "https://github.com/0xStruct/helium-airship"
+      },
+      "highlights": [
+        "Ultra-low overhead lift gas",
+        "Continuous pressure telemetry",
+        "Direct manifold link to Airship"
+      ],
+      "accentColor": "#2dd4bf"
+    },
+    {
+      "id": "formalvm",
+      "name": "FormalVM",
+      "tagline": "Verification Scanner — Launching Soon",
+      "status": "wip",
+      "badge": "SOON",
+      "description": "Machine-checked execution scanner inspecting every crate in transit. Proofs pass to the Verified dispatch line; invalid artifacts divert through the Reject chute. Launching soon at formal.fast.",
+      "sprite": "./sprites/formalvm.webp",
+      "hoverMotion": "lift",
+      "pinAnchor": { "x": 822, "y": 308 },
+      "cameraFocus": { "x": 822, "y": 430, "zoom": 1.65 },
+      "hitbox": [
+        [700, 445],
+        [825, 325],
+        [942, 385],
+        [942, 445],
+        [818, 522],
+        [700, 485]
+      ],
+      "links": {
+        "docs": "https://formal.fast",
+        "github": "https://github.com/0xStruct/formalVM"
+      },
+      "highlights": [
+        "Zero-sorry proof checking",
+        "Deterministic state transitions",
+        "Real-time Verified / Reject routing"
+      ],
+      "accentColor": "#f59e0b"
+    },
+    {
+      "id": "airship",
+      "name": "Airship",
+      "tagline": "Verified Cargo Dispatch",
+      "status": "live",
+      "badge": "VERIFIED",
+      "description": "Helium-buoyed transport vessel moored at the eastern sky-dock. Loads verified payloads and ferries them across the archipelago. Available at airship.im.",
+      "sprite": "./sprites/airship.webp",
+      "hoverMotion": "bob",
+      "pinAnchor": { "x": 1150, "y": 182 },
+      "cameraFocus": { "x": 1145, "y": 335, "zoom": 1.55 },
+      "hitbox": [
+        [1005, 290],
+        [1150, 210],
+        [1295, 275],
+        [1295, 380],
+        [1155, 445],
+        [1005, 385]
+      ],
+      "links": {
+        "docs": "https://airship.im",
+        "github": "https://github.com/0xStruct/helium-airship"
+      },
+      "highlights": [
+        "Carries exclusively Verified crates",
+        "Inter-island archipelago routes",
+        "Buoyant Helium-fed propulsion"
+      ],
+      "accentColor": "#818cf8"
+    }
+  ],
+  "conveyors": [
+    {
+      "id": "main-belt",
+      "label": "Raw Ingress Belt",
+      "points": [
+        [522, 448],
+        [664, 522],
+        [766, 471]
+      ],
+      "sprite": "./sprites/crate-raw.webp",
+      "speedSec": 6.5,
+      "count": 4,
+      "crateSize": 42
+    },
+    {
+      "id": "verified-belt",
+      "label": "Verified Dispatch Belt",
+      "points": [
+        [914, 381],
+        [992, 342],
+        [1088, 390]
+      ],
+      "sprite": "./sprites/crate-verified.webp",
+      "speedSec": 5.5,
+      "count": 3,
+      "crateSize": 42,
+      "fadeInEndT": 0.24,
+      "dimAfterTurn": { "fromT": 0.48, "opacity": 0.42 }
+    },
+    {
+      "id": "reject-belt",
+      "label": "Reject Chute",
+      "points": [
+        [882, 480],
+        [1058, 570]
+      ],
+      "sprite": "./sprites/crate-reject.webp",
+      "speedSec": 4.2,
+      "count": 2,
+      "crateSize": 38
+    }
+  ],
+  "effects": [
+    {
+      "id": "formalvm-beam",
+      "type": "scanner-beam",
+      "position": { "x": 825, "y": 408 },
+      "color": "#38bdf8",
+      "label": "SCANNING"
+    },
+    {
+      "id": "helium-steam",
+      "type": "steam-puff",
+      "position": { "x": 798, "y": 60 },
+      "color": "#ffffff"
+    },
+    {
+      "id": "reject-beacon",
+      "type": "beacon",
+      "position": { "x": 1068, "y": 584 },
+      "color": "#fb7185",
+      "label": "REJECT"
+    }
+  ]
+}

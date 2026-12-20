@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <!-- Helium-Filled Airship floating over Eastern Dock around (1140, 390) -->
+  <g stroke="#243042" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Mooring Cables -->
+    <line x1="1080" y1="448" x2="1080" y2="495" stroke="#64748b" stroke-width="2" stroke-dasharray="4 4"/>
+    <line x1="1185" y1="436" x2="1185" y2="488" stroke="#64748b" stroke-width="2" stroke-dasharray="4 4"/>
+
+    <!-- Cargo Gondola Suspended Underneath -->
+    <polygon points="1095,432 1175,402 1205,418 1125,448" fill="#e0e7ff"/>
+    <polygon points="1095,432 1125,448 1125,472 1095,456" fill="#a5b4fc"/>
+    <polygon points="1125,448 1205,418 1205,442 1125,472" fill="#6366f1"/>
+    <!-- Gondola Portholes -->
+    <circle cx="1148" cy="451" r="4.5" fill="#fef08a"/>
+    <circle cx="1168" cy="444" r="4.5" fill="#fef08a"/>
+    <circle cx="1188" cy="436" r="4.5" fill="#fef08a"/>
+
+    <!-- Tail Fins -->
+    <polygon points="1225,312 1272,286 1264,335 1228,342" fill="#818cf8"/>
+    <polygon points="1235,365 1278,376 1255,394 1222,380" fill="#6366f1"/>
+
+    <!-- Main Dirigible Hull (angled along 2:1 iso axis) -->
+    <g transform="rotate(-18 1142 365)">
+      <ellipse cx="1142" cy="365" rx="126" ry="62" fill="#f8fafc"/>
+      <!-- Soft pastel belly shading -->
+      <path d="M 1020 375 Q 1142 442 1264 375 Q 1142 412 1020 375 Z" fill="#c7d2fe" stroke="none"/>
+      <!-- Accent stripe -->
+      <path d="M 1022 362 Q 1142 396 1262 362" fill="none" stroke="#818cf8" stroke-width="9"/>
+      <path d="M 1022 362 Q 1142 396 1262 362" fill="none" stroke="#243042" stroke-width="2.5"/>
+      <!-- Warm highlight -->
+      <path d="M 1060 330 Q 1135 304 1210 326" fill="none" stroke="#ffffff" stroke-width="7" opacity="0.9"/>
+      <!-- Nose cone -->
+      <circle cx="1020" cy="365" r="8" fill="#fbbf24"/>
+    </g>
+  </g>
+</svg>

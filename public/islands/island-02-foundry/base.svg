@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <!-- Fallback SVG for Island 02: Sovereign Proof Foundry (Under Construction) -->
+  <g stroke="#243042" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Floating Hull -->
+    <polygon points="150,330 480,495 480,535 190,385" fill="#9fb3c9"/>
+    <polygon points="810,330 480,495 480,535 770,385" fill="#768fa9"/>
+    <!-- Main Platform Sides -->
+    <polygon points="120,300 480,480 480,515 120,335" fill="#c9d6e4"/>
+    <polygon points="840,300 480,480 480,515 840,335" fill="#98aec5"/>
+    <!-- Top Deck (2:1 isometric diamond: 360x180 radii) -->
+    <polygon points="480,120 840,300 480,480 120,300" fill="#f5f1e8"/>
+    <!-- Blueprint Grid -->
+    <g stroke="#38bdf8" stroke-width="1" stroke-dasharray="5 5" opacity="0.5">
+      <line x1="300" y1="210" x2="660" y2="390"/>
+      <line x1="660" y1="210" x2="300" y2="390"/>
+      <ellipse cx="560" cy="310" rx="85" ry="42" fill="none"/>
+    </g>
+    <!-- Mini Construction Crane (Upper-Left) -->
+    <line x1="360" y1="280" x2="360" y2="120" stroke="#f59e0b" stroke-width="8"/>
+    <line x1="330" y1="135" x2="490" y2="180" stroke="#f59e0b" stroke-width="6"/>
+    <line x1="470" y1="175" x2="470" y2="235" stroke="#475569" stroke-width="2" stroke-dasharray="3 3"/>
+    <!-- Suspended Proof Polyhedron -->
+    <polygon points="470,225 492,240 470,262 448,240" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>
+    <!-- Half-Built Sovereign Vault (Center-Right) -->
+    <ellipse cx="560" cy="325" rx="68" ry="34" fill="#cbd5e1"/>
+    <path d="M 498 320 L 498 282 A 62 31 0 0 1 622 282 L 622 320" fill="#e2e8f0"/>
+    <ellipse cx="560" cy="282" rx="62" ry="31" fill="#f8fafc" stroke-dasharray="6 4"/>
+  </g>
+</svg>

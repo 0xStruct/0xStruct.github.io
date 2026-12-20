@@ -1,0 +1,119 @@
+{
+  "id": "island-02-foundry",
+  "name": "Proof Foundry",
+  "subtitle": "Island 02 — 0xStruct Vision, ZK & Lean 4 Homage",
+  "worldPos": { "x": 100, "y": 740 },
+  "size": { "w": 960, "h": 540 },
+  "baseImage": "./base.webp",
+  "dockAnchors": {
+    "NW": { "x": 270, "y": 245 },
+    "NE": { "x": 665, "y": 225 },
+    "SE": { "x": 665, "y": 385 },
+    "SW": { "x": 270, "y": 385 }
+  },
+  "projects": [
+    {
+      "id": "0xstruct",
+      "name": "0xStruct",
+      "tagline": "The Builder & Vision",
+      "status": "wip",
+      "badge": "BUILDER",
+      "description": "Always under construction. 0xStruct is the studio behind Skyworks—crafting sovereign, math-backed infrastructure from first principles, where every structural block is formally verified before it is laid.",
+      "sprite": "./sprites/empty.svg",
+      "hoverMotion": "none",
+      "pinAnchor": { "x": 315, "y": 95 },
+      "cameraFocus": { "x": 350, "y": 195, "zoom": 1.65 },
+      "hitbox": [
+        [250, 120],
+        [375, 45],
+        [395, 195],
+        [355, 290],
+        [260, 265]
+      ],
+      "links": {
+        "docs": "https://x.com/0xStruct",
+        "github": "https://github.com/0xStruct"
+      },
+      "highlights": [
+        "First-principles engineering & digital sovereignty",
+        "Every layer audited by math, not just hope",
+        "Open, modular sky-island ecosystem in progress"
+      ],
+      "accentColor": "#f59e0b"
+    },
+    {
+      "id": "zk-foundry",
+      "name": "ZK Foundry",
+      "tagline": "Homage to Plonky3 & Polygon",
+      "status": "wip",
+      "badge": "ZK · STARK",
+      "description": "A tribute to the zero-knowledge pioneers powering succinct, verifiable compute. The hoisted polyhedron honors Polygon and Plonky3—bringing high-speed STARKs, FRI commitments, and arithmetic circuits to sovereign systems.",
+      "sprite": "./sprites/empty.svg",
+      "hoverMotion": "none",
+      "pinAnchor": { "x": 445, "y": 258 },
+      "cameraFocus": { "x": 435, "y": 235, "zoom": 1.7 },
+      "hitbox": [
+        [380, 155],
+        [475, 130],
+        [495, 225],
+        [450, 345],
+        [345, 315]
+      ],
+      "links": {
+        "docs": "https://polygon.technology",
+        "github": "https://github.com/Plonky3/Plonky3"
+      },
+      "highlights": [
+        "Inspired by Plonky3 modular STARK toolkits",
+        "Homage to Polygon's ZK proving breakthroughs",
+        "Succinct proofs for trustless off-chain compute"
+      ],
+      "accentColor": "#8b5cf6"
+    },
+    {
+      "id": "lean4-sanctuary",
+      "name": "Lean 4 Sanctuary",
+      "tagline": "Formal Proofs & Math Bedrock",
+      "status": "wip",
+      "badge": "LEAN 4",
+      "description": "A mathematical sanctuary rising column by column under scaffolding—paying homage to Lean 4. Every stone placed here represents a machine-checked theorem with zero sorry, turning security from an assumption into a proof.",
+      "sprite": "./sprites/empty.svg",
+      "hoverMotion": "none",
+      "pinAnchor": { "x": 615, "y": 140 },
+      "cameraFocus": { "x": 580, "y": 240, "zoom": 1.65 },
+      "hitbox": [
+        [485, 190],
+        [585, 135],
+        [685, 200],
+        [670, 310],
+        [520, 325],
+        [475, 260]
+      ],
+      "links": {
+        "docs": "https://lean-lang.org",
+        "github": "https://github.com/leanprover/lean4"
+      },
+      "highlights": [
+        "Homage to Lean 4 & dependent type theory",
+        "Zero-sorry cryptographic & VM specifications",
+        "Timeless mathematical foundations for security"
+      ],
+      "accentColor": "#06b6d4"
+    }
+  ],
+  "conveyors": [],
+  "effects": [
+    {
+      "id": "zk-polyhedron-pulse",
+      "type": "beacon",
+      "position": { "x": 424, "y": 166 },
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "vault-pulse",
+      "type": "beacon",
+      "position": { "x": 565, "y": 245 },
+      "color": "#06b6d4"
+    }
+  ]
+}

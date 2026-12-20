@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <!-- FormalVM Verification Scanner Arch (SVG fallback): centered on rendered base.webp Center Pad (820, 445) -->
+  <g transform="translate(45, -78)" stroke="#243042" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Far Pillar (NW side of belt) -->
+    <polygon points="736,465 764,451 764,515 736,529" fill="#cbd5e1"/>
+    <polygon points="708,451 736,465 736,529 708,515" fill="#e2e8f0"/>
+
+    <!-- Overhead Arch Gantry -->
+    <polygon points="775,416 846,452 775,488 704,452" fill="#fef3c7"/>
+    <polygon points="704,452 775,488 775,516 704,480" fill="#fde68a"/>
+    <polygon points="846,452 775,488 775,516 846,480" fill="#f59e0b"/>
+
+    <!-- Near Pillar (SE side of belt) -->
+    <polygon points="790,510 818,496 818,568 790,582" fill="#94a3b8"/>
+    <polygon points="762,496 790,510 790,582 762,568" fill="#e2e8f0"/>
+
+    <!-- Scanner Optics Housing on Top -->
+    <polygon points="775,396 814,416 775,436 736,416" fill="#f8fafc"/>
+    <polygon points="736,416 775,436 775,452 736,432" fill="#bae6fd"/>
+    <polygon points="814,416 775,436 775,452 814,432" fill="#38bdf8"/>
+
+    <!-- Status LED Strip -->
+    <line x1="720" y1="468" x2="762" y2="489" stroke="#38bdf8" stroke-width="5"/>
+    <circle cx="775" cy="414" r="6" fill="#38bdf8"/>
+  </g>
+</svg>
