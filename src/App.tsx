@@ -95,8 +95,8 @@ export function App() {
   }, [manifests, selectedRef]);
 
   const handleSelectProject = useCallback(
-    (islandId: string, project: ProjectItem) => {
-      if (wasDragged()) return;
+    (islandId: string, project: ProjectItem, ignoreDragGuard = false) => {
+      if (!ignoreDragGuard && wasDragged()) return;
       const isl = manifests.find((m) => m.id === islandId);
       if (!isl) return;
 
@@ -149,7 +149,7 @@ export function App() {
             : allProjects.length - 1
           : (idx + delta + allProjects.length) % allProjects.length;
       const next = allProjects[nextIdx];
-      handleSelectProject(next.island.id, next.project);
+      handleSelectProject(next.island.id, next.project, true);
     },
     [allProjects, handleSelectProject, selectedRef]
   );
@@ -305,7 +305,9 @@ export function App() {
         showCalibratorButton={isLocalhost() || editMode}
         zoomPercent={Math.round(camera.zoom * 100)}
         onSelectIsland={handleSelectIsland}
-        onSelectProject={handleSelectProject}
+        onSelectProject={(islandId, project) =>
+          handleSelectProject(islandId, project, true)
+        }
         onHoverProject={setHoveredProjectId}
         onZoomIn={() => zoomBy(1.2)}
         onZoomOut={() => zoomBy(1 / 1.2)}

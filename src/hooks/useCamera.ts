@@ -74,7 +74,7 @@ export function useCamera({
   const getZoomLimits = useCallback(() => {
     const { w, h } = getViewportSize();
     const fitZoom = Math.min(w / bounds.width, h / bounds.height);
-    const minZoom = Math.max(0.28, fitZoom * 0.72);
+    const minZoom = Math.max(0.18, fitZoom * 0.65);
     const maxZoom = Math.max(2.6, fitZoom * 3.4);
     return { fitZoom, minZoom, maxZoom };
   }, [bounds.height, bounds.width, getViewportSize]);
@@ -109,20 +109,23 @@ export function useCamera({
     const { w, h } = getViewportSize();
     const isMobile = w < 768;
 
-    // Frame the full stacked archipelago so both Core Pipeline and Proof Foundry
-    // are visible together on narrow vertical screens as well as desktop.
+    // Account for transparent horizontal padding on the 1600x900 island stage
+    // so the main island sits dead-center and generously framed on mobile screens.
+    const effectiveW = isMobile ? Math.min(bounds.width, 1240) : bounds.width;
+    const effectiveH = bounds.height;
     const padW = isMobile ? 0.96 : 0.9;
-    const padH = isMobile ? 0.78 : 0.84;
-    const fitZoom = Math.min((w * padW) / bounds.width, (h * padH) / bounds.height);
-    const zoom = isMobile ? fitZoom : Math.min(fitZoom, 0.95);
+    const padH = isMobile ? 0.76 : 0.84;
+    const { minZoom, maxZoom } = getZoomLimits();
+    const fitZoom = Math.min((w * padW) / effectiveW, (h * padH) / effectiveH);
+    const zoom = clamp(isMobile ? fitZoom : Math.min(fitZoom, 0.95), minZoom, maxZoom);
     const centerX = bounds.minX + bounds.width / 2;
     const centerY = bounds.minY + bounds.height / 2;
     return clampCamera({
       x: w / 2 - centerX * zoom,
-      y: h / 2 - centerY * zoom - (isMobile ? 16 : 6),
+      y: h / 2 - centerY * zoom - (isMobile ? 14 : 6),
       zoom,
     });
-  }, [bounds, clampCamera, getViewportSize]);
+  }, [bounds, clampCamera, getViewportSize, getZoomLimits]);
 
   // Animation loop for smooth camera flights & pan inertia
   const ensureAnimLoop = useCallback(() => {
@@ -404,6 +407,10 @@ export function useCamera({
         if (Math.hypot(velocityRef.current.vx, velocityRef.current.vy) > 1.2) {
           ensureAnimLoop();
         }
+        // Reset drag distance on the next tick so subsequent HUD clicks are never blocked
+        setTimeout(() => {
+          dragDistanceRef.current = 0;
+        }, 0);
       }
     },
     [ensureAnimLoop]
