@@ -84,7 +84,7 @@ export const HudDock: React.FC<HudDockProps> = ({
               0xStruct&apos;s Ecosystem
             </h1>
             <p className="truncate text-[11px] font-medium text-slate-500">
-              Sovereign future, backed by proofs.
+              Sovereign future, built on proofs.
             </p>
           </div>
         </a>
